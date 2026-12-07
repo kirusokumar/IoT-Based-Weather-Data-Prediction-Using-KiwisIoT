@@ -153,7 +153,7 @@ Read the complete project tutorial on Hackster.io:
 
 **Website:** https://kiwisiot.in/
 
-**Example Projects:** https://github.com/Kiwistron/KiwisIoT-Projects/tree/main
+**Example Projects:** https://github.com/Kiwistron/KiwisIoT-Projects
 
 ---
 
